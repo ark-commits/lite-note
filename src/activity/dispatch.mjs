@@ -1,8 +1,9 @@
 // A dispatcher owns one snapshot. Retries re-use the original event unchanged.
 export function createDispatcher() {
-  let sequence = 0;
+  const sequenceByZone = new Map();
   return function dispatch(zone, parcelId) {
-    sequence += 1;
+    const sequence = (sequenceByZone.get(zone) ?? 0) + 1;
+    sequenceByZone.set(zone, sequence);
     return { zone, parcelId, id: sequence };
   };
 }
