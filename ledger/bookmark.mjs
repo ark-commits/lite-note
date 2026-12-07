@@ -1,5 +1,5 @@
 export function bookmark(position) {
-  return { at: position[0], row: position[1] };
+  return { at: position[0] };
 }
 
 export function resume(bookmark) {
