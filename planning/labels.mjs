@@ -1,3 +1,3 @@
 export function depotLabels(items) {
-  return items.map(item => item.depot);
+  return Array.from(items, item => item.depot);
 }
