@@ -1,3 +1,4 @@
 export function parcelCountLabel(count) {
-  return count === 1 ? "1 parcel" : String(count) + " parcels";
+  const label = count > 1 ? "parcels" : "parcel";
+  return String(count) + " " + label;
 }
