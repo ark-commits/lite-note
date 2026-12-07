@@ -1,6 +1,6 @@
 import { appendRoute } from "./archive.mjs";
 
-const codes = new Map([["hold_at_counter", "H"], ["locker", "L"]]);
+const codes = new Map([["locker", "L"]]);
 
 export function recordRoute(parcelId, mode) {
   if (!codes.has(mode)) throw new Error("Unknown routing mode");
