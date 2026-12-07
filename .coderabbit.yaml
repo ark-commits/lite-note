@@ -4,4 +4,4 @@ reviews:
   auto_review:
     enabled: true
     base_branches:
-      - "^lab/parcel-base-20261207$"
+      - "^lab/parcel-archive-base-20261207$"
