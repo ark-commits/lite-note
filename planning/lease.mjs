@@ -3,5 +3,5 @@ export function openLease(sequence) {
 }
 
 export function renewLease(old, sequence) {
-  return { token: sequence, rev: old.rev + 1 };
+  return { token: old.token, rev: old.rev + 1 };
 }
